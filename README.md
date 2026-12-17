@@ -7,6 +7,7 @@
 | 技能 | 用途 | 使用示例 |
 | --- | --- | --- |
 | [cr](skills/cr/SKILL.md) | 沿调用链审查代码，区分行为缺陷、可精简的防御逻辑和必要校验。默认只审查。 | 用 cr 审查暂存区，重点看错误处理和重复判空。 |
+| [work-directory](skills/work-directory/SKILL.md) | 管理工作区，创建任务目录，检查目录、链接和 Python 环境，按需生成索引。 | 用 work-directory 只读检查我指定的工作区。 |
 
 ## 添加技能
 

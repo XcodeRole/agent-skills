@@ -1,0 +1,27 @@
+{
+  "managed_entries": [
+    ".workspace-layout.json",
+    "AGENTS.md",
+    "README.md",
+    "archive",
+    "artifacts",
+    "bin",
+    "docs",
+    "projects",
+    "scratch",
+    "scripts",
+    "tasks",
+    "worktree",
+    ".venvs"
+  ],
+  "preserved_entries": [],
+  "compatibility_links": {},
+  "tool_links": {},
+  "project_links": {},
+  "bin_links": {},
+  "pinned_projects": {},
+  "pinned_tasks": {},
+  "project_containers": [],
+  "python_environments": {},
+  "relocated_paths": {}
+}
