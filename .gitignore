@@ -12,3 +12,7 @@ node_modules/
 *.pem
 *.p12
 *.pfx
+
+# Local workspace settings and generated indexes
+.workspace-layout.json
+**/docs/workspace-index.md
